@@ -126,7 +126,7 @@ Guardrails for input and output with LLMs via different model providers:
 
 ### Document Readers
 
-Reading and vectorizing documents with LLMs via Ollama:
+
 
 * **[JSON](https://github.com/ThomasVitale/llm-apps-java-spring-ai/tree/main/data-ingestion/document-readers/document-readers-json-ollama)**
 * **[Markdown](https://github.com/ThomasVitale/llm-apps-java-spring-ai/tree/main/data-ingestion/document-readers/document-readers-markdown-ollama)**
